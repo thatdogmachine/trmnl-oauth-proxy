@@ -8,6 +8,6 @@
     "dev": "wrangler dev"
   },
   "dependencies": {
-    "wrangler": "^4.3.0"
+    "wrangler": "^4.59.1"
   }
 }
